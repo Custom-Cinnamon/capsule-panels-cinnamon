@@ -1,0 +1,18 @@
+{
+  "uuid": "capsule-panels@Custom-Cinnamon",
+  "name": "Capsule Panels",
+  "description": "Стилизация зон выбранных панелей (_leftBox, _centerBox, _rightBox) в капсулы у края экрана со сплошной рамкой, настройкой цвета и оттенка обоев (GdkPixbuf), размером шрифта по зонам и защитой стилей от перезаписи.",
+  "version": "0.1.8",
+  "max-instances": 1,
+  "cinnamon-version": [
+    "6.0",
+    "6.2",
+    "6.4",
+    "6.6",
+    "6.8",
+    "7.0",
+    "7.2"
+  ],
+  "url": "https://github.com/Custom-Cinnamon/capsule-panels-cinnamon",
+  "last-edited": 1798486711
+}
